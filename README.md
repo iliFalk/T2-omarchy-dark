@@ -40,9 +40,9 @@ To keep a frozen copy instead, download the archive, unpack it into `~/.config/o
 
 ## Docs
 
+- `docs/deployment.md` — how a new version reaches an installed copy.
+- `docs/development.md` — internals, palettes and tests.
+
 - `docs/DEVELOPMENT.md` — the palette table, the terminal slots, how the steps follow the light palette, the wallpaper and the credits.
 - `LICENSE` — MIT.
 
-## Deployment
-
-How a new version reaches an installed copy: [`docs/deployment.md`](docs/deployment.md).
